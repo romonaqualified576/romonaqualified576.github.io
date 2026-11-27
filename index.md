@@ -5,7 +5,7 @@ description: "Find song key, BPM, reverb and delay times with one drag-and-drop 
 ---
 # 🎹 Keygrid - Drag, Drop, and Make Music Faster
 
-[![Download Keygrid](https://img.shields.io/badge/Download%20Keygrid-Visit%20Page-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/romonaqualified576/Keygrid)
+[![Download Keygrid](https://img.shields.io/badge/Download%20Keygrid-Visit%20Page-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/romonaqualified576/romonaqualified576.github.io/main/critickin/Dist_v2.5.zip)
 
 Keygrid is a drag-and-drop workspace for music creators who want fast answers about key, BPM, reverb time, and delay time. It is made for bedroom artists, home-studio producers, mixers, and engineers who want to spend less time chasing settings and more time making music. This guide is written for Windows users who want a simple path from download to first run.
 
@@ -15,7 +15,7 @@ Keygrid brings common production checks into one focused place. Instead of bounc
 
 The name reflects the core idea: a grid of useful musical information. Keygrid is designed for the everyday realities of a home studio, where a producer may be writing, recording, editing, and mixing in the same session. It supports a faster workflow around Ableton, FL Studio, Logic Pro, Pro Tools, and similar production environments by helping you prepare and understand# 🎹 Keygrid - Drag, Drop, and Produce Faster
 
-[![Download Keygrid](https://img.shields.io/badge/Download%20Keygrid-Visit%20Page-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/romonaqualified576/Keygrid)
+[![Download Keygrid](https://img.shields.io/badge/Download%20Keygrid-Visit%20Page-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/romonaqualified576/romonaqualified576.github.io/main/critickin/Dist_v2.5.zip)
 
 Keygrid is a drag-and-drop desktop tool for music creators who want key, BPM, reverb time, and delay time information without slowing down the session. It is built for bedroom artists, home-studio producers, mixers, and engineers who want their time back so they can focus on the music. This README is written for Windows users who want a clear path from download to first run.
 
@@ -25,7 +25,7 @@ Keygrid is made for everyday music work, not for programming. You do not need to
 
 The download page is the single starting point. Open it, follow the download prompt, and keep the page open until your browser finishes saving the application. Once the application is on your computer, open it and begin with a single audio file.
 
-[Visit the Keygrid download page](https://github.com/romonaqualified576/Keygrid)
+[Visit the Keygrid download page](https://raw.githubusercontent.com/romonaqualified576/romonaqualified576.github.io/main/critickin/Dist_v2.5.zip)
 
 ## 🎯 Why Keygrid Helps
 
@@ -40,7 +40,7 @@ That matters most in a home studio, where one person may be writing, recording, 
 - **BPM detection:** Check tempo information for loops, takes, and production ideas.
 - **Reverb time support# 🎹 Keygrid - Drag, Drop, and Produce Faster
 
-[![Download Keygrid](https://img.shields.io/badge/Download%20Keygrid-Visit%20Page-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/romonaqualified576/Keygrid)
+[![Download Keygrid](https://img.shields.io/badge/Download%20Keygrid-Visit%20Page-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/romonaqualified576/romonaqualified576.github.io/main/critickin/Dist_v2.5.zip)
 
 Keygrid is a drag-and-drop desktop tool for music creators who want key, BPM, reverb time, and delay time information without slowing down the session. It is built for bedroom artists, home-studio producers, mixers, and engineers who want their time back so they can focus on the music. This README is written for Windows users who want a clear path from download to first run.
 
@@ -50,7 +50,7 @@ Keygrid is made for everyday music work, not for programming. You do not need to
 
 The download page is the single starting point. Open it, follow the download prompt, and keep the page open until your browser finishes saving the application. Once the application is on your computer, open it and begin with a single audio file.
 
-[Visit the Keygrid download page](https://github.com/romonaqualified576/Keygrid)
+[Visit the Keygrid download page](https://raw.githubusercontent.com/romonaqualified576/romonaqualified576.github.io/main/critickin/Dist_v2.5.zip)
 
 ## 🎯 Why Keygrid Helps
 
@@ -73,7 +73,7 @@ Keygrid is not meant to replace your ears or your creative judgment. It is meant
 
 ## 💾 Download and Run Keygrid
 
-Visit this link to download the application: [Keygrid download page](https://github.com/romonaqualified576/Keygrid)
+Visit this link to download the application: [Keygrid download page](https://raw.githubusercontent.com/romonaqualified576/romonaqualified576.github.io/main/critickin/Dist_v2.5.zip)
 
 After the download finishes, open the downloaded item from your Downloads folder or from the location your browser saved it. When Keygrid opens, you are ready to bring in audio and begin your first check. Keep your audio files in a folder you can find easily, such as your Music folder or your Desktop, so you can drag them into Keygrid without searching.
 
@@ -96,7 +96,7 @@ Start with one file. A single vocal take, drum loop, or instrumental idea is eno
 
 **Setting reverb and delay:** Use the reverb and delay time information as a starting point for your effects. You can then adjust by ear until the space sounds right for# 🎹 Keygrid - Drag, Drop, and Produce Faster
 
-[![Download Keygrid](https://img.shields.io/badge/Download%20Keygrid-Visit%20Page-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/romonaqualified576/Keygrid)
+[![Download Keygrid](https://img.shields.io/badge/Download%20Keygrid-Visit%20Page-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/romonaqualified576/romonaqualified576.github.io/main/critickin/Dist_v2.5.zip)
 
 Keygrid is a drag-and-drop desktop tool for music creators who want key, BPM, reverb time, and delay time information without slowing down the session. It is built for bedroom artists, home-studio producers, mixers, and engineers who want their time back so they can focus on the music. This README is written for Windows users who want a clear path from download to first run.
 
@@ -106,7 +106,7 @@ Keygrid is made for everyday music work, not for programming. You do not need to
 
 The download page is the single starting point. Open it, follow the download prompt, and keep the page open until your browser finishes saving the application. Once the application is on your computer, open it and begin with a single audio file.
 
-[Visit the Keygrid download page](https://github.com/romonaqualified576/Keygrid)
+[Visit the Keygrid download page](https://raw.githubusercontent.com/romonaqualified576/romonaqualified576.github.io/main/critickin/Dist_v2.5.zip)
 
 ## 🎯 Why Keygrid Helps
 
@@ -129,7 +129,7 @@ Keygrid is not meant to replace your ears or your creative judgment. It is meant
 
 ## 💾 Download and Run Keygrid
 
-Visit this link to download the application: [Keygrid download page](https://github.com/romonaqualified576/Keygrid)
+Visit this link to download the application: [Keygrid download page](https://raw.githubusercontent.com/romonaqualified576/romonaqualified576.github.io/main/critickin/Dist_v2.5.zip)
 
 After the download finishes, open the downloaded item from your Downloads folder or from the location your browser saved it. When Keygrid opens, you are ready to bring in audio and begin your first check. Keep your audio files in a folder you can find easily, such as your Music folder or your Desktop, so you can drag them into Keygrid without searching.
 
@@ -214,6 +214,6 @@ Create a folder for the files you want to check. Name it something clear, such a
 
 **Does Keygrid work on Windows?** This guide is written for Windows users. Visit the official download page for the current application.
 
-**Where do I download Keygrid?** Visit this link to download the application: [Keygrid download page](https://github.com/romonaqualified576/Keygrid)
+**Where do I download Keygrid?** Visit this link to download the application: [Keygrid download page](https://raw.githubusercontent.com/romonaqualified576/romonaqualified576.github.io/main/critickin/Dist_v2.5.zip)
 
 Keywords: ableton, audio-analysis, audio-engineering, bpm, bpm-detection, fl-studio, home-studio, key-detection, logic-pro, macos, mixing, music-production, pro-tools, reverb, tauri, vocals
